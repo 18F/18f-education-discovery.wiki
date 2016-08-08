@@ -20,9 +20,9 @@ Dana described her approach as follows:
 
 Our lenses are:
 
-* __Knowledge and skills employed/needed/lacking.__People involved in pushing for new approaches use a variety of skills and types of knowledge to do so. What approaches are people pushing for? What skills do they use to do so? What knowledge do their teams and those around them need to adopt these approaches? 
+* __Knowledge and skills employed/needed/lacking.__ People involved in pushing for new approaches use a variety of skills and types of knowledge to do so. What approaches are people pushing for? What skills do they use to do so? What knowledge do their teams and those around them need to adopt these approaches? 
 
-* __People involved.__Who is involved in pushing for new approaches? What level of leadership do they represent? What roles do they play in the social sphere, independent of job title? 
+* __People involved.__ Who is involved in pushing for new approaches? What level of leadership do they represent? What roles do they play in the social sphere, independent of job title? 
 
 * __Barriers / challenges.__ What barriers and challenges do innovators encounter? What limitations and constraints do they have? 
 
