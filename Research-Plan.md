@@ -20,20 +20,15 @@ Dana described her approach as follows:
 
 Our lenses are:
 
-* _Knowledge and skills employed/needed/lacking_
-    People involved in pushing for new approaches use a variety of skills and types of knowledge to do so. What approaches are people pushing for? What skills do they use to do so? What knowledge do their teams and those around them need to adopt these approaches? 
+* __Knowledge and skills employed/needed/lacking.__People involved in pushing for new approaches use a variety of skills and types of knowledge to do so. What approaches are people pushing for? What skills do they use to do so? What knowledge do their teams and those around them need to adopt these approaches? 
 
-* _People involved_
-    Who is involved in pushing for new approaches? What level of leadership do they represent? What roles do they play in the social sphere, independent of job title? 
+* __People involved.__Who is involved in pushing for new approaches? What level of leadership do they represent? What roles do they play in the social sphere, independent of job title? 
 
-* _Barriers / challenges_
-    What barriers and challenges do innovators encounter? What limitations and constraints do they have? 
+* __Barriers / challenges.__ What barriers and challenges do innovators encounter? What limitations and constraints do they have? 
 
-* _Timing_
-    When is education effective? At what part (or parts) of a transformation process does it help? Are there particular moments or events when educational intervention is more effective?
+* __Timing.__ When is education effective? At what part (or parts) of a transformation process does it help? Are there particular moments or events when educational intervention is more effective?
 
-* _Format_
-    What formats of education work? What kind of schedule or time commitment? In person or online, or a mix? During work hours or outside of it? 
+* __Format.__ What formats of education work? What kind of schedule or time commitment? In person or online, or a mix? During work hours or outside of it? 
 
 ##Research Participants
 
