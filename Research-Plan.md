@@ -32,4 +32,14 @@ Our lenses are:
 
 ##Research Participants
 
-Coming soon.
+We identified 5 different roles that we interviewed over the course of this project:
+
+* __Educators.__ Individuals or teams inside the federal government focused on tasked with delivering education and training offerings, either within their agency or government-wide.
+
+* __Innovators.__ Individuals or teams working to institute new practices and processes inside the federal government, either within their agency or government-wide, who may or may not be seeking out education and training opportunities that can support them in this work.
+
+* __Executives.__ Individuals working at an executive level inside the federal government who are responsible for administering new practices and processes inside their agency, who may or may not be seeking out education and training opportunities that can support them this work.
+
+* __Students.__ Individuals inside the federal government who are currently or have recently participated in an education or training experience offered by an agency.
+
+* __Stakeholders.__ Individuals who work in 18F/OCSIT/TTS, and who have a vested interest in the outcome of the research.
