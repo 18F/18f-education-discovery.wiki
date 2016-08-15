@@ -32,7 +32,7 @@ Our lenses are:
 
 ##Research Participants
 
-We identified 5 different roles that we interviewed over the course of this project:
+We identified five different roles that we interviewed over the course of this project:
 
 * __Educators.__ Individuals or teams inside the federal government focused on delivering education and training, either within their agency or government-wide.
 
