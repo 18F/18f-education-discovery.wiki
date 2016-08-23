@@ -4,6 +4,7 @@ This wiki is home to the findings, methods, planning, and timeline documents for
 
 ##Our Approach
 
-##Key documents
-
-##Team
+##Key documents (forthcoming)
+- Conversation guide
+- Problem statement
+- Methodology
