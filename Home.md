@@ -7,4 +7,4 @@ This wiki is home to the findings, methods, planning, and timeline documents for
 ##Key documents (forthcoming)
 - Conversation guide
 - Problem statement
-- Methodology
+- [Methodology supplement](https://github.com/18F/18f-education-discovery/blob/master/methodology.md)
