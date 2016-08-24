@@ -5,6 +5,6 @@ This wiki is home to the findings, methods, planning, and timeline documents for
 ##Our Approach
 
 ##Key documents (forthcoming)
-- Conversation guide
+- [Conversation guide](https://github.com/18F/18f-education-discovery/blob/master/conversation-guide.md)
 - Problem statement
 - [Methodology supplement](https://github.com/18F/18f-education-discovery/blob/master/methodology.md)
